@@ -1,0 +1,43 @@
+﻿<Window x:Class="LibraryManagementApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LibraryManagementApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800"
+        WindowState="Maximized"
+        >
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width=".3*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Rectangle Grid.Column="0">
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#FF4D92AA" Offset="0"/>
+                    <GradientStop Color="#FF2980BC" Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+        
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height=".25*"/>
+                <RowDefinition Height=".2*"/>
+                <RowDefinition Height=".2*"/>
+                <RowDefinition Height=".2*"/>
+                <RowDefinition Height=".2*"/>
+                <RowDefinition Height=".45*"/>
+            </Grid.RowDefinitions>
+            <Button x:Name="btnDashboard" Grid.Row="1" Content="DASHBOARD" Click="btnDashboard_Click" />
+            <Button x:Name="btnBooks" Grid.Row="2" Content="BOOKS" Click="btnBooks_Click" />
+            <Button x:Name="btnUsers" Grid.Row="3" Content="USERS" Click="btnUsers_Click" />
+            <Button x:Name="btnCheckoutTracker" Grid.Row="4" Content="CHECKOUT TRACKER" Click="btnCheckoutTracker_Click" />
+        </Grid>
+        
+        <Frame Grid.Column="1" x:Name="Main" NavigationUIVisibility="Hidden" />
+    </Grid>
+</Window>
